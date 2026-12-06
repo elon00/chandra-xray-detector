@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms chandra_xray_detector_reentrancy_blocked
+#print axioms chandra_xray_detector_underpaid_rejected
+#print axioms chandra_xray_detector_zero_owner_rejected
+#print axioms chandra_xray_detector_mint_preserves_cap
+#print axioms chandra_xray_detector_mint_conserves_supply_diff
+end LeanVerify
